@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails du Projet | Yacine Portfolio</title>
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="detail-page">
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none;"><span class="gradient-text">Yacine.</span></a>
+            </div>
+            <a href="index.html" class="btn btn-primary"><i class="fas fa-arrow-left"></i> Retour</a>
+        </div>
+    </nav>
+
+    <main class="container project-detail-content" style="padding-top: 150px;">
+        <div id="project-header">
+            <div class="project-tags" id="detail-tags"></div>
+            <h1 id="detail-title" class="section-title" style="text-align: left;">Chargement du projet...</h1>
+            <p id="detail-description" class="hero-subtitle" style="max-width: 800px;"></p>
+        </div>
+
+        <div class="project-showcase">
+            <img id="detail-image" src="" alt=""
+                style="width: 100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+        </div>
+
+        <div class="project-info-grid"
+            style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 60px; margin-top: 60px;">
+            <div class="project-content-text">
+                <h2>À propos de ce projet</h2>
+                <div id="detail-full-text">
+                    <p>Ce projet sera bientôt documenté avec tous les détails techniques et les défis relevés.</p>
+                </div>
+            </div>
+            <div class="project-sidebar">
+                <div class="info-card">
+                    <h3>Technologies utilisées</h3>
+                    <ul id="tech-list" style="list-style: none; padding-top: 15px;"></ul>
+                </div>
+                <div class="hero-actions" style="margin-top: 30px;">
+                    <a href="#" class="btn btn-gradient" id="live-link">Voir en direct <i
+                            class="fas fa-external-link-alt"></i></a>
+                    <a href="#" class="btn btn-outline" id="repo-link"><i class="fab fa-github"></i> Code Source</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer style="margin-top: 100px;">
+        <div class="container footer-content">
+            <p>&copy; 2025 Yacine Portfolio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { projects } from './src/projects-data.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const projectId = params.get('id');
+            const project = projects.find(p => p.id == projectId) || projects[0];
+
+            if (project) {
+                document.title = `${project.title} | Yacine Portfolio`;
+                document.getElementById('detail-title').textContent = project.title;
+                document.getElementById('detail-description').textContent = project.description;
+                document.getElementById('detail-image').src = project.image;
+                document.getElementById('detail-image').alt = project.title;
+
+                const tagsContainer = document.getElementById('detail-tags');
+                project.tags.forEach(tag => {
+                    const span = document.createElement('span');
+                    span.className = 'tag';
+                    span.textContent = tag;
+                    span.style.marginRight = '10px';
+                    tagsContainer.appendChild(span);
+                });
+
+                const techList = document.getElementById('tech-list');
+                project.tags.forEach(tech => {
+                    const li = document.createElement('li');
+                    li.innerHTML = `<i class="fas fa-check" style="color: var(--accent-purple); margin-right: 10px;"></i> ${tech}`;
+                    li.style.marginBottom = '10px';
+                    techList.appendChild(li);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

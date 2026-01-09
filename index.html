@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yacine | Développeur Fullstack & Designer UI/UX</title>
+    <meta name="description"
+        content="Développeur Fullstack spécialisé dans la création d'interfaces modernes, performantes et optimisées pour le SEO. Découvrez mes projets et services.">
+    <meta name="keywords" content="Développeur Fullstack, Web Design, React, Node.js, Portfolio, SEO, UI/UX">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://votre-domaine.com/">
+    <meta property="og:title" content="Yacine | Développeur Fullstack & Designer UI/UX">
+    <meta property="og:description" content="Création d'expériences numériques haut de gamme.">
+    <meta property="og:image" content="https://votre-domaine.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://votre-domaine.com/">
+    <meta property="twitter:title" content="Yacine | Développeur Fullstack & Designer UI/UX">
+    <meta property="twitter:description" content="Création d'expériences numériques haut de gamme.">
+    <meta property="twitter:image" content="https://votre-domaine.com/og-image.jpg">
+
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav id="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="gradient-text">Yacine.</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#hero">Accueil</a></li>
+                    <li><a href="#about">Histoire</a></li>
+                    <li><a href="#skills">Compétences</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="links.html" class="btn btn-outline btn-sm">Mes Business <i class="fas fa-link"></i></a>
+                    <div class="nav-socials">
+                        <a href="https://github.com/yacineb03" target="_blank" title="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/yacine" target="_blank" title="LinkedIn"><i
+                                class="fab fa-linkedin"></i></a>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Me contacter</a>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <!-- Hero Section -->
+            <section id="hero" class="section">
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            Développeur Web <br>
+                            <span class="gradient-text">Passionné.</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Je transforme des idées complexes en expériences numériques fluides et esthétiques. Créons
+                            ensemble le web de demain.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-gradient">Voir mes projets <i
+                                    class="fas fa-arrow-right"></i></a>
+                            <a href="#contact" class="btn btn-outline">Me contacter <i class="fas fa-comment"></i></a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="blob-container">
+                            <div class="blob"></div>
+                            <img src="./images/profil accuel.jpg" alt="Yacine Portfolio" id="profile-img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section (Storytelling) -->
+            <section id="about" class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Qui suis-<span class="gradient-text">je ?</span></h2>
+                    </div>
+                    <div class="about-grid">
+                        <div class="about-text">
+                            <div class="about-tabs">
+                                <button class="tab-btn active" data-tab="sport">Mon Parcours Sportif</button>
+                                <button class="tab-btn" data-tab="code">Ma Passion pour le Code</button>
+                            </div>
+
+                            <div class="tab-content active" id="tab-sport">
+                                <p>J’ai commencé le basket à l’âge de 15 ans. Dès ma deuxième année, j’ai intégré un
+                                    club <strong>semi-professionnel</strong> avec un centre de formation. Cette étape
+                                    m’a permis de découvrir très tôt un environnement exigeant, basé sur le <span
+                                        class="highlight-simple">travail</span>, la <span
+                                        class="highlight-simple">discipline</span> et la <span
+                                        class="highlight-simple">rigueur</span>.</p>
+                                <p>Par la suite, j’ai rejoint le deuxième meilleur club de Marseille. Nous avons
+                                    remporté la coupe et sommes montés en <strong>Pré-National</strong>. Cette
+                                    expérience de haut niveau m’a appris l’esprit d’équipe, la mentalité de compétiteur
+                                    et le dépassement de soi.</p>
+                                <p>Aujourd'hui, j'ai choisi de mettre le sport de haut niveau entre parenthèses pour me
+                                    consacrer à d'autres défis, mais ce n'est pas un arrêt définitif. Je continue de
+                                    cultiver cette <span class="highlight-simple">rage de vaincre</span> et je
+                                    reviendrai sur les parquets
+                                    plus fort, animé par la même passion qui me pousse aujourd'hui à exceller dans le
+                                    développement.</p>
+                            </div>
+
+                            <div class="tab-content" id="tab-code">
+                                <p>Depuis le collège, j’ai toujours eu un intérêt marqué pour le code. Ces dernières
+                                    années, j’ai commencé à m’y investir <strong>sérieusement</strong>, et j’y retrouve
+                                    aujourd’hui les mêmes sensations que dans le sport de haut niveau : <span
+                                        class="highlight-simple">concentration</span> et <span
+                                        class="highlight-simple">satisfaction personnelle</span>.</p>
+                                <p>Aujourd’hui, le développement web est une véritable passion. C'est une continuité
+                                    naturelle de mon parcours sportif, où je retrouve les mêmes piliers : <span
+                                        class="highlight-simple">discipline</span>, <span
+                                        class="highlight-simple">persévérance</span> et recherche constante de <span
+                                        class="highlight-simple">performance</span>.</p>
+                            </div>
+
+                            <div class="hero-actions" style="margin-top: 30px;">
+                                <a href="#" class="btn btn-gradient">Télécharger mon CV <i
+                                        class="fas fa-download"></i></a>
+                            </div>
+                        </div>
+                        <div class="about-media">
+                            <div class="media-box slider-box">
+                                <div class="slider-track">
+                                    <img src="./images/Image-Sport.png" alt="Sport 1">
+                                    <img src="./images/image-Sport-2.png" alt="Sport 2">
+                                    <img src="./images/image-Sport-3.png" alt="Sport 3">
+                                    <!-- Duplicate for seamless loop -->
+                                    <img src="./images/Image-Sport.png" alt="Sport 1">
+                                </div>
+                                <div class="media-label">Vibe Sportive</div>
+                            </div>
+                            <div class="media-box video-box">
+                                <video autoplay muted loop playsinline>
+                                    <source src="./videos/video-sport.mp4" type="video/mp4">
+                                    Votre navigateur ne supporte pas la vidéo.
+                                </video>
+                                <div class="media-label">Dépassement de soi</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Compétences <span class="gradient-text">Techniques</span></h2>
+                        <p>Mon arsenal technique en constante évolution.</p>
+                    </div>
+                    <div class="skills-grid-bars">
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span>HTML</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-bar" style="width: 0%" data-percent="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span>CSS / SCSS</span>
+                                <span>45%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-bar" style="width: 0%" data-percent="45"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>36%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-bar" style="width: 0%" data-percent="36"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span>PHP</span>
+                                <span>23%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-bar" style="width: 0%" data-percent="23"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span>React / Next.js</span>
+                                <span>8%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-bar" style="width: 0%" data-percent="8"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span>MySQL / Firebase</span>
+                                <span>12%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-bar" style="width: 0%" data-percent="12"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Mes <span class="gradient-text">Projets</span></h2>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">Tous</button>
+                            <button class="filter-btn" data-filter="personnel">Projets Personnels</button>
+                            <button class="filter-btn" data-filter="client">Clientèle Service</button>
+                            <button class="filter-btn" data-filter="webacademie">WebAcademie (Epitech)</button>
+                        </div>
+                    </div>
+                    <div class="projects-grid" id="projects-container">
+                        <!-- Projects will be injected by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section (Command Center) -->
+            <section id="contact" class="section">
+                <div class="container">
+                    <div class="mission-control">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="terminal-title">mission_control.exe</div>
+                            <div class="system-status">
+                                <span class="status-dot"></span>
+                                SYSTEM: READY
+                            </div>
+                        </div>
+
+                        <div class="contact-grid-modern">
+                            <div class="contact-info-panel">
+                                <div class="command-block">
+                                    <h2 class="mission-title">Prêt à <span class="gradient-text">décoller ?</span></h2>
+                                    <p class="mission-desc">Initialisez une session pour transformer vos idées en
+                                        réalité numérique.</p>
+                                </div>
+                                <div class="contact-stats">
+                                    <div class="stat-item">
+                                        <i class="fas fa-satellite-dish"></i>
+                                        <span>Status : Disponible</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Base : Marseille, France</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <i class="fas fa-paper-plane"></i>
+                                        <span>Latence : < 24h</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <form id="contact-form" class="terminal-form">
+                                <div class="form-group command-line">
+                                    <span class="prompt">></span>
+                                    <input type="text" id="name" placeholder="INIT.NOM" required>
+                                </div>
+                                <div class="form-group command-line">
+                                    <span class="prompt">></span>
+                                    <input type="email" id="email" placeholder="INIT.EMAIL" required>
+                                </div>
+                                <div class="form-group command-line">
+                                    <span class="prompt">></span>
+                                    <textarea id="message" placeholder="COMMANDE.MESSAGE..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn-terminal">
+                                    <span class="btn-glitch">INITIER LA CONNEXION</span>
+                                    <i class="fas fa-terminal"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container footer-content">
+                <p>&copy; 2025 Yacine Portfolio. Tous droits réservés.</p>
+                <div class="social-links">
+                    <a href="https://github.com/yacineb03" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/yacine" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/yacine" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="./src/main.js"></script>
+</body>
+
+</html>

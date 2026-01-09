@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebElite | Chaque pixel inspire, chaque visiteur admire</title>
+    <meta name="description"
+        content="WebElite conçoit des sites web performants pour la visibilité et la croissance de votre activité. Sites vitrines, SEO, et automatisations.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Flatpickr for Booking -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/dark.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://npmcdn.com/flatpickr/dist/l10n/fr.js"></script>
+</head>
+
+<body>
+    <!-- Terminal Loader Animation -->
+    <div id="terminal-loader">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+                <!-- Lines will be injected here via JS -->
+                <span class="cursor"></span>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="hero-canvas"
+        style="position: fixed; top: 0; left: 0; z-index: -1; pointer-events: none; opacity: 0.4;"></canvas>
+    <div class="scroll-progress"></div>
+    <div class="glow-bg"></div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="gradient-text">WebElite</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#methode">Méthode</a></li>
+                <li><a href="#temoignages">Témoignages</a></li>
+                <li><a href="#engagement">Engagement</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="mailto:contact@webelite.fr" class="btn btn-outline btn-sm"><i class="fas fa-envelope"></i> Par
+                    mail</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Rendez-vous</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="tech-label">WEB // DIGITAL // AI // SEO</span>
+                    <h1 class="hero-title">L'ingénierie digitale <span class="gradient-text">sans limites</span>.</h1>
+                    <p class="hero-subtitle">Du site vitrine au SaaS complexe, en passant par l'IA et le SEO. Nous
+                        bâtissons les outils qui propulsent votre vision.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary btn-lg">Lancer un projet <i
+                                class="fas fa-rocket"></i></a>
+                        <a href="#services" class="btn btn-outline btn-lg">Exploration</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- À Propos / Fondateur -->
+        <section id="propos-moi" class="section">
+            <div class="container">
+                <div class="about-flex">
+                    <div class="about-image">
+                        <div class="image-frame">
+                            <img src="images/image-moi.jpg" alt="Fondateur WebElite"
+                                onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop'">
+                            <div class="frame-glow"></div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <span class="tech-label">FONDATION // VISION</span>
+                        <h2 class="section-title">L'homme derrière le <span class="gradient-text">code</span>.</h2>
+                        <p>Passionné par l'architecture digitale, je ne me contente pas de "faire des sites". Je crée
+                            des systèmes hybrides. Je fusionne l'ingénierie logicielle classique avec la puissance de
+                            l'<strong>Intelligence Artificielle</strong> pour bâtir des outils qui automatisent votre
+                            croissance et dominent votre secteur.</p>
+                        <p>Mon moteur ? La <strong>rage de vaincre</strong> et l'obsession de la performance technique.
+                            Chez WebElite,
+                            on n'utilise pas l'IA pour remplacer le talent, on l'utilise pour le décupler.</p>
+                        <div class="expertise-tags">
+                            <span class="tag">Fullstack Dev</span>
+                            <span class="tag">SEO Expert</span>
+                            <span class="tag">AI Architect</span>
+                            <span class="tag">SaaS Strategy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pourquoi WebElite (Value Prop) -->
+        <section id="pourquoi" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tech-label">VISION // ENGAGEMENT</span>
+                    <h2 class="section-title">Plus qu'une agence, un <span class="gradient-text">partenaire</span>.</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Transparence Totale</h3>
+                        <p>Propriété à 100% de vos outils. Aucun frais caché, aucun abonnement obligatoire.</p>
+                    </div>
+                    <div class="why-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Vitesse Extrême</h3>
+                        <p>Des interfaces optimisées pour un chargement instantané, parce que chaque seconde perdue est
+                            un client perdu.</p>
+                    </div>
+                    <div class="why-card">
+                        <i class="fas fa-microchip"></i>
+                        <h3>Tech de Pointe</h3>
+                        <p>Nous utilisons les technos des géants du web (React, Node, AI) pour vos projets locaux.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Punchlines Section -->
+        <section class="punchlines-section">
+            <div class="container">
+                <div class="punchline-item">
+                    <span class="gradient-text">"Votre ambition, mon exécution. On code votre ascension."</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services (Infinite Marquee) -->
+        <section id="services" class="section">
+            <div class="container-full">
+                <div class="section-header">
+                    <span class="tech-label">ÉCOSYSTÈME // SOLUTIONS</span>
+                    <h2 class="section-title">Tout l'univers <span class="gradient-text">digital</span>.</h2>
+                    <p>Une expertise globale pour une domination locale et nationale.</p>
+                </div>
+
+                <div class="services-marquee-wrapper">
+                    <div class="services-marquee">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-code"></i></div>
+                            <h3>Développement SaaS</h3>
+                            <p>Transformez votre idée en plateforme web monétisable avec une architecture scalable.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-brain"></i></div>
+                            <h3>Intelligence & Auto.</h3>
+                            <p>Intégration d'IA métier pour automatiser vos processus complexes et décupler la
+                                productivité de vos équipes.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                            <h3>SEO & Croissance</h3>
+                            <p>Dominez les résultats Google et générez un flux de prospects qualifiés en continu.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-desktop"></i></div>
+                            <h3>Écosystèmes Vitrines</h3>
+                            <p>Des sites vitrines qui convertissent, connectés à vos réseaux et outils de gestion.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-robot"></i></div>
+                            <h3>Automatisations Métier</h3>
+                            <p>Connectez vos outils (CRM, Calendrier, Mails) pour éliminer les tâches répétitives.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+                            <h3>E-commerce Avancé</h3>
+                            <p>Boutiques en ligne optimisées pour le mobile avec systèmes de paiement sécurisés.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-lock"></i></div>
+                            <h3>Sécurité & Maintenance</h3>
+                            <p>Protection contre les cyber-attaques et mises à jour garantissant 100% de disponibilité.
+                            </p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-database"></i></div>
+                            <h3>Data & Analytics</h3>
+                            <p>Comprenez le comportement de vos visiteurs pour prendre des décisions basées sur les
+                                chiffres.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="tarifs" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Des tarifs <span class="gradient-text">stratégiques</span>.</h2>
+                    <p>Des prix clairs pour des ambitions sans limites.</p>
+                </div>
+                <div class="pricing-grid">
+                    <!-- Vitrine -->
+                    <div class="pricing-card" data-tilt>
+                        <div class="card-inner">
+                            <div class="price-header">
+                                <h3>Pack Vitrine</h3>
+                                <div class="price">À partir de <span>990€</span></div>
+                            </div>
+                            <ul class="price-features">
+                                <li><i class="fas fa-bolt"></i> Design Exclusif</li>
+                                <li><i class="fas fa-bolt"></i> 100% Responsive</li>
+                                <li><i class="fas fa-bolt"></i> SEO Local Optimisé</li>
+                                <li><i class="fas fa-bolt"></i> Livraison express</li>
+                            </ul>
+                            <a href="mailto:contact@webelite.fr?subject=Demande Pack Vitrine"
+                                class="btn btn-outline full-width">Commander <i class="fas fa-rocket"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Business -->
+                    <div class="pricing-card featured" data-tilt>
+                        <div class="card-inner">
+                            <div class="popular-tag">RECOMMANDÉ</div>
+                            <div class="price-header">
+                                <h3>Pack Business</h3>
+                                <div class="price">À partir de <span>1890€</span></div>
+                            </div>
+                            <ul class="price-features">
+                                <li><i class="fas fa-star"></i> Stratégie SEO Avancée</li>
+                                <li><i class="fas fa-star"></i> Automatisations RDV</li>
+                                <li><i class="fas fa-star"></i> Copywriting inclus</li>
+                                <li><i class="fas fa-star"></i> Support Prioritaire</li>
+                            </ul>
+                            <a href="mailto:contact@webelite.fr?subject=Demande Pack Business"
+                                class="btn btn-primary full-width">Lancer ma croissance <i class="fas fa-fire"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Custom -->
+                    <div class="pricing-card" data-tilt>
+                        <div class="card-inner">
+                            <div class="price-header">
+                                <h3>Sur Mesure</h3>
+                                <div class="price"><span>Sur Devis</span></div>
+                            </div>
+                            <ul class="price-features">
+                                <li><i class="fas fa-crown"></i> E-commerce complet</li>
+                                <li><i class="fas fa-crown"></i> Audit stratégique complet</li>
+                                <li><i class="fas fa-crown"></i> Design haute couture</li>
+                                <li><i class="fas fa-crown"></i> Accompagnement VIP</li>
+                            </ul>
+                            <a href="mailto:contact@webelite.fr?subject=Demande Projet Sur Mesure"
+                                class="btn btn-outline full-width">Projet unique <i class="fas fa-gem"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Elite Stack Ticker -->
+        <div class="tech-ticker-container">
+            <div class="tech-ticker">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>GSAP</span>
+                <span>NODE.JS</span>
+                <span>REACT</span>
+                <span>NEXT.JS</span>
+                <span>FIREBASE</span>
+                <span>MYSQL</span>
+                <span>PHP8</span>
+                <span>UI/UX</span>
+                <span>SEO</span>
+            </div>
+            <div class="tech-ticker">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>GSAP</span>
+                <span>NODE.JS</span>
+                <span>REACT</span>
+                <span>NEXT.JS</span>
+                <span>FIREBASE</span>
+                <span>MYSQL</span>
+                <span>PHP8</span>
+                <span>UI/UX</span>
+                <span>SEO</span>
+            </div>
+        </div>
+
+        <!-- Méthode -->
+        <section id="methode" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tech-label">SYSTÈME // PROCESS</span>
+                    <h2 class="section-title">L'ingénierie du <span class="gradient-text">succès</span>.</h2>
+                    <p>Une approche structurée pour des résultats hors normes.</p>
+                </div>
+
+                <div class="process-flow">
+                    <div class="process-item">
+                        <div class="process-number">01</div>
+                        <div class="process-icon"><i class="fas fa-comments"></i></div>
+                        <div class="process-content">
+                            <h3>Immersion</h3>
+                            <p>Analyse profonde de votre métier et de vos concurrents pour identifier vos leviers de
+                                croissance uniques.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-item">
+                        <div class="process-number">02</div>
+                        <div class="process-icon"><i class="fas fa-microchip"></i></div>
+                        <div class="process-content">
+                            <h3>Ingénierie</h3>
+                            <p>Architecture de votre solution. On code votre avantage compétitif avec les technos les
+                                plus robustes du marché.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-item">
+                        <div class="process-number">03</div>
+                        <div class="process-icon"><i class="fas fa-rocket"></i></div>
+                        <div class="process-content">
+                            <h3>Déploiement</h3>
+                            <p>Mise en ligne, indexation SEO prioritaire et tests de performance extrêmes. Votre site
+                                est prêt au combat.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-item">
+                        <div class="process-number">04</div>
+                        <div class="process-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="process-content">
+                            <h3>Expansion</h3>
+                            <p>Formation, maintenance et optimisation continue. Vous n'êtes jamais seul face à votre
+                                outil digital.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="humor-footer" style="text-align: center; margin-top: 60px; width: 100%;">
+                    <p><i class="fas fa-shield-alt"></i> Zéro magie noire. Juste de la logique, de la passion et
+                        beaucoup de café.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Punchline 2 -->
+        <section class="punchlines-section" style="padding: 60px 0;">
+            <div class="container text-center">
+                <div class="punchline-item" style="font-size: 2.2rem;">
+                    <span class="gradient-text">"L’élite du digital, pour un impact phénoménal."</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="temoignages" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tech-label">AVIS // RÉSULTATS</span>
+                    <h2 class="section-title">Ils nous font <span class="gradient-text">confiance</span>.</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p>"WebElite a transformé notre visibilité locale. On est passé de la page 4 à la première place
+                            sur Google en 3 mois."</p>
+                        <div class="client-info">
+                            <strong>Jean-Marc D.</strong>
+                            <span>Artisan Menuisier</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p>"Le système de réservation automatique nous fait gagner environ 4h de secrétariat par
+                            semaine. Rentabilisé instantanément."</p>
+                        <div class="client-info">
+                            <strong>Sonia K.</strong>
+                            <span>Cabinet Esthétique</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engagement Section (Replaces FAQ) -->
+        <section id="engagement" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tech-label">STANDARDS // QUALITÉ</span>
+                    <h2 class="section-title">L'engagement <span class="gradient-text">Elite</span>.</h2>
+                    <p>On ne se contente pas de coder, on bâtit votre supériorité numérique.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card" data-tilt>
+                        <i class="fas fa-crown"></i>
+                        <h3>Propriété Souveraine</h3>
+                        <p>Le code, le design et le domaine vous appartiennent à 100%. Aucun abonnement captif, aucune
+                            "magie" verrouillée.</p>
+                    </div>
+                    <div class="why-card" data-tilt>
+                        <i class="fas fa-tachometer-alt"></i>
+                        <h3>Vitesse Absolue</h3>
+                        <p>On vise le score 99+ sur Google PageSpeed. Un site qui charge en moins d'une seconde pour ne
+                            perdre aucun client.</p>
+                    </div>
+                    <div class="why-card" data-tilt>
+                        <i class="fas fa-user-shield"></i>
+                        <h3>Accès Direct</h3>
+                        <p>Zéro intermédiaire. Vous collaborez directement avec l'architecte du projet pour une
+                            réactivité maximale.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="contact" class="section cta-section">
+            <div class="container">
+                <div class="booking-container">
+                    <div class="booking-header">
+                        <span class="tech-label">DISPONIBILITÉS // AUDIT</span>
+                        <h2 class="cta-title">Réserver votre <span class="gradient-text">audit gratuit</span></h2>
+                        <p>Choisissez un créneau pour discuter de votre projet de vive voix.</p>
+                    </div>
+
+                    <form action="https://formspree.io/f/mqakpree" method="POST" class="booking-form">
+                        <div class="booking-grid">
+                            <!-- Date Selection -->
+                            <div class="booking-step">
+                                <h3>1. Choisir une date</h3>
+                                <input type="text" id="booking-date" name="date" placeholder="Sélectionner une date"
+                                    required>
+                                <div id="calendar-inline"></div>
+                            </div>
+
+                            <!-- Time & Info Selection -->
+                            <div class="booking-step">
+                                <h3>2. Vos informations</h3>
+                                <div class="input-group">
+                                    <input type="text" name="name" placeholder="Votre Nom" required>
+                                    <input type="email" name="email" placeholder="Votre Email" required>
+                                </div>
+
+                                <div class="time-slots" id="time-slots">
+                                    <p class="small-label">Créneaux disponibles :</p>
+                                    <div class="slots-grid">
+                                        <label class="slot-item">
+                                            <input type="radio" name="time" value="09:00" required>
+                                            <span>09:00</span>
+                                        </label>
+                                        <label class="slot-item">
+                                            <input type="radio" name="time" value="10:30">
+                                            <span>10:30</span>
+                                        </label>
+                                        <label class="slot-item">
+                                            <input type="radio" name="time" value="14:00">
+                                            <span>14:00</span>
+                                        </label>
+                                        <label class="slot-item">
+                                            <input type="radio" name="time" value="15:30">
+                                            <span>15:30</span>
+                                        </label>
+                                        <label class="slot-item">
+                                            <input type="radio" name="time" value="17:00">
+                                            <span>17:00</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <textarea name="message"
+                                    placeholder="Parlez-moi brièvement de votre projet..."></textarea>
+
+                                <button type="submit" class="btn btn-primary full-width">
+                                    Confirmer le rendez-vous <i class="fas fa-calendar-check"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                    <p class="signature-text" style="margin-top: 40px;">Vous recevrez une confirmation par mail sous
+                        24h.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 WebElite. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="#">Mentions Légales</a>
+                    <a href="#">Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
